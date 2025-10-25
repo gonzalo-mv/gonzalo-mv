@@ -7,7 +7,7 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gonzamv-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gonzamv)
-[![Portfolio](https://img.shields.io/badge/Portfolio-gonzalo--mv.xyz-4A7C4A?style=for-the-badge&logo=safari&logoColor=white)](https://gonza.ar)
+[![Portfolio](https://img.shields.io/badge/Portfolio-gonza.ar-4A7C4A?style=for-the-badge&logo=safari&logoColor=white)](https://gonza.ar)
 [![Email](https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gmartinezvisintini@gmail.com)
 
 </div>
@@ -85,16 +85,9 @@ Landing con showcase de productos, optimizada para SEO y conversión.
 
 ---
 
-<div align="center">
-  <img src="https://github.com/mayhemantt/mayhemantt/blob/main/icons/coffee.gif" width="50">
-  <em>Actually mate, not coffee ☝️</em>
-</div>
-
----
 
 <div align="center">
 
-**Si llegaste hasta aca, revisa mis repos y dale ⭐ a alguno que te guste!**
 
 </div>
 

@@ -1,6 +1,6 @@
 # Gonzalo Martínez Visintini
 
-Software implementation and AI automation at [KeySistemas](https://keysistemas.com), a three-person family company in Mendoza, Argentina. I build business software for small companies and support the people who use it.
+Software implementation and AI automation at [KeySistemas](https://keysistemas.com), in Mendoza, Argentina. I build business software and add AI to it.
 
 | Project | What it does | Status |
 |---|---|---|
